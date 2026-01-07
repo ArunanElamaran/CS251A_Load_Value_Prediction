@@ -1,0 +1,8 @@
+Import('*')
+
+SimObject('LoadValuePredictor.py', sim_objects=['LoadClassificationTable', 'ConstantVerficiationUnit', 'LVPT', 'LVPU'])
+
+Source('constant_verification_unit.cc')
+Source('load_classification_table.cc')
+Source('lvp_table.cc')
+Source('lvp_unit.cc')
